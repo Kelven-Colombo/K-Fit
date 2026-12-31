@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Na nuvem, sem as fotos e vídeos (limite de 25 MB). Ao trocar de celular pelo cabo, vai tudo. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="midia/" />
+    </cloud-backup>
+</data-extraction-rules>

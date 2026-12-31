@@ -1,4 +1,15 @@
-node_modules/
-dist/
-*.log
+# Android / Gradle
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+
+# Nunca vão para o git: chaves de assinatura e APKs
+*.jks
+*.keystore
+*.apk
 .DS_Store
+*.log

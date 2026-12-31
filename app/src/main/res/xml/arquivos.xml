@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pastas de onde o app empresta arquivos: captura da câmera e treino compartilhado. -->
+<paths>
+    <cache-path name="camera" path="camera/" />
+    <cache-path name="enviar" path="enviar/" />
+</paths>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- O backup do Android aceita até 25 MB. Com vídeos passaria disso e o histórico também deixaria de ser guardado. -->
+<full-backup-content>
+    <exclude domain="file" path="midia/" />
+</full-backup-content>

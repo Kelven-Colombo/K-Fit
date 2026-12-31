@@ -1,4 +1,5 @@
-# Confere cada envio. Não publica nada.
+# Confere cada envio: testes e APK. Não publica nada.
+# O APK daqui serve só para conferir: a assinatura é outra, e o celular não atualiza por cima do app instalado.
 name: Testes
 on:
   push:
@@ -13,14 +14,17 @@ concurrency:
 jobs:
   testar:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-java@v4
         with:
-          node-version: 24
-          cache: npm
-      - run: npm ci --no-audit --no-fund
-      - run: npm run lint
-      - run: npm test
-      - run: npm run build
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+      - run: sh gradlew :dominio:test :app:testDebugUnitTest :app:lintDebug :app:assembleDebug --console=plain
+      - uses: actions/upload-artifact@v4
+        with:
+          name: k-fit-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 14
