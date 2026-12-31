@@ -1,5 +1,8 @@
 # K-Fit
 
+> **Em migração para Android nativo (Kotlin + Compose).** Leia `docs/PLANO-ANDROID.md` antes de tudo.
+> O texto abaixo descreve a versão web, que é a referência.
+
 PWA de treino A/B para uso pessoal no Android (React + Vite, JavaScript). Textos, código e conversa em pt-BR.
 **O que faz, comandos, campos do plano e pastas:** `README.md`.
 
@@ -26,4 +29,4 @@ Botões grandes e ação principal embaixo: o uso é com uma mão, na academia.
 - `kelven-colombo.github.io` é dividido com outros projetos: chaves e caches sempre com prefixo `kfit`.
 - O `id` de um exercício em `plano.json` liga ao histórico. Não renomear.
 - As frases de `regras` em `plano.json` são orientações de saúde escolhidas pelo dono: não alterar sem ele pedir.
-- Antes de enviar: `npm run lint`, `npm test` e `npm run build`. Enviar para a `main` publica na hora.
+- Antes de enviar: `npm run lint`, `npm test` e `npm run build`.

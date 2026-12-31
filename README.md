@@ -3,16 +3,8 @@
 Treino A/B no celular: carga e repetições por série, descanso com vibração, progressão, histórico
 com gráfico e animação de cada exercício. Instala no Android pelo Chrome e funciona sem internet.
 
-**Abrir:** https://kelven-colombo.github.io/K-Fit/
-
-## Instalar no Android
-
-1. Abra o endereço acima no **Chrome**.
-2. Menu ⋮ > **Adicionar à tela inicial** > **Instalar**.
-3. Abra pelo ícone uma vez com internet. Depois disso funciona offline.
-
-Os registros ficam só no celular. Antes de trocar de aparelho ou limpar os dados do Chrome,
-use **Ajustes > Exportar backup**.
+**Em migração para app Android nativo** (Kotlin). O plano está em `docs/PLANO-ANDROID.md`.
+O código abaixo é da versão web, guardada na branch `web`.
 
 ## Rodar no computador
 
@@ -31,15 +23,9 @@ npm run dev        # http://localhost:5173
 | `npm run icones` | gera os PNGs a partir de `public/icone.svg` |
 | `npm run banco` | baixa de novo o banco de exercícios |
 
-## Publicar
-
-Todo envio para a `main` roda lint, testes e build. Se passar, publica sozinho no GitHub Pages
-(`.github/workflows/publicar.yml`). O app avisa quando há versão nova e só atualiza quando você toca.
-
 ## Mudar o plano
 
-Edite o `plano.json` (dá para fazer pelo site do GitHub, até no celular). Se algo estiver errado,
-a publicação para, diz qual exercício corrigir, e a versão no ar continua a anterior.
+Edite o `plano.json`. Se algo estiver errado, o build para e diz qual exercício corrigir.
 
 | Campo | Para que serve |
 |---|---|
