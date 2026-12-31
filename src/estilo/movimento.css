@@ -1,0 +1,36 @@
+/* Curto e pousando devagar, como nos outros apps. */
+@keyframes subir { from { transform: translateY(12px); opacity: 0; } }
+@keyframes aparecer { from { opacity: 0; } }
+@keyframes cair { from { transform: translateY(-20px); opacity: 0; } }
+@keyframes folha { from { transform: translateY(100%); } }
+@keyframes tracar { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes pulo { 40% { transform: translateY(-5px); } }
+@keyframes tremer { 20%, 60% { transform: translateX(-5px); } 40%, 80% { transform: translateX(5px); } }
+@keyframes carimbo { from { scale: 0.3; rotate: -40deg; } }
+@keyframes alternar { 0%, 44% { opacity: 0; } 50%, 94% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes rolar { from { transform: rotate(200deg); } }
+@keyframes entrar { from { transform: translateX(110px); opacity: 0; } }
+.an-disco { transform-origin: 0 0; }
+[data-girar] { animation: entrar 600ms var(--saida) both; }
+[data-girar] .an-disco { animation: rolar 1s var(--saida) both; }
+
+/* Troca de tela: a foto do cartão cresce, o resto desliza */
+:root { --de: 32px; }
+:root[data-dir='volta'] { --de: -32px; }
+:root[data-dir='aba'] { --de: 0; }
+::view-transition-group(*) { animation-duration: 260ms; animation-timing-function: cubic-bezier(0.2, 0.8, 0.3, 1); }
+::view-transition-group(topo), ::view-transition-group(rodape) { z-index: 5; }
+::view-transition-group(recado) { z-index: 9; }
+::view-transition-old(tela) { animation: sair 130ms both; }
+::view-transition-new(tela) { animation: chegar 260ms cubic-bezier(0.2, 0.8, 0.3, 1) both; }
+@keyframes sair { to { opacity: 0; } }
+@keyframes chegar { from { opacity: 0; transform: translateX(var(--de)); } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after, ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; transition: none !important; }
+  /* A troca das fotos é o conteúdo: continua, só que sem esmaecer. */
+  .anim img + img { animation: alternar 2s infinite step-end !important; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .topo, .rodape { background: var(--fundo); backdrop-filter: none; }
+}

@@ -1,0 +1,42 @@
+* { box-sizing: border-box; margin: 0; -webkit-tap-highlight-color: transparent; }
+html { background: var(--fundo); overscroll-behavior-y: none; }
+body { font: 16px/1.4 'Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; color: var(--texto); }
+body::before {
+  content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(30rem 24rem at 90% -6rem, var(--luz-1), transparent 70%), radial-gradient(26rem 22rem at -6rem 100%, var(--luz-2), transparent 70%);
+}
+button, input, textarea { font: inherit; color: inherit; }
+button { border: 0; background: none; cursor: pointer; touch-action: manipulation; user-select: none; }
+button:disabled { opacity: 0.4; cursor: default; }
+:focus-visible { outline: 2px solid var(--foco); outline-offset: 2px; }
+h1, h2, h3 { font-weight: 700; line-height: 1.15; letter-spacing: -0.015em; text-wrap: balance; }
+p { text-wrap: pretty; }
+ul { list-style: none; padding: 0; }
+small { font-size: 13px; color: var(--texto-3); display: block; }
+::placeholder { color: var(--texto-3); opacity: 1; }
+
+/* Estrutura da tela */
+.casca { min-height: 100dvh; display: flex; flex-direction: column; max-width: 520px; margin: 0 auto; }
+.tela { flex: 1; display: flex; flex-direction: column; gap: 16px; padding: 12px 16px 28px; view-transition-name: tela; }
+.topo {
+  position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 10px; min-height: 64px;
+  padding: calc(env(safe-area-inset-top) + 8px) 16px 8px; background: var(--vidro); backdrop-filter: blur(16px) saturate(1.5); view-transition-name: topo;
+}
+.topo h1 { flex: 1; font-size: 22px; min-width: 0; }
+.marca { font-size: 20px; letter-spacing: -0.01em; }
+.marca img { display: block; }
+.contagem { font-size: 18px; font-weight: 700; color: var(--texto-3); font-variant-numeric: tabular-nums; }
+.rodape {
+  position: sticky; bottom: 0; z-index: 6; padding-bottom: env(safe-area-inset-bottom);
+  background: var(--vidro); backdrop-filter: blur(16px) saturate(1.5); border-top: 1px solid var(--borda-cartao); view-transition-name: rodape;
+}
+.acoes { display: flex; gap: 10px; padding: 12px 16px; }
+.abas { display: flex; padding: 4px 8px 6px; }
+.abas button { flex: 1; min-height: 56px; display: grid; justify-items: center; align-content: center; gap: 3px; font-size: 12px; font-weight: 600; color: var(--texto-3); }
+.abas span { display: grid; place-items: center; width: 56px; height: 30px; border-radius: 999px; transition: background-color 180ms; }
+.abas [aria-current] { color: var(--texto); }
+.abas [aria-current] span { background: color-mix(in srgb, var(--area-texto) 18%, transparent); color: var(--area-texto); }
+.secao { font-size: 18px; margin-top: 6px; }
+.linha-info { color: var(--texto-3); font-size: 15px; }
+.linha-info b { color: var(--texto); }
+.vazio { color: var(--texto-3); padding: 32px 0; }
