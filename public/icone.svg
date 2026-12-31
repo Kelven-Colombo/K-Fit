@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- Ícone do K-Fit (padrão da família): halter inclinado, branco com destaque em degradê -->
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F2A3F"/><stop offset="1" stop-color="#0B111D"/></linearGradient>
+    <linearGradient id="borda" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".25"/><stop offset="1" stop-color="#fff" stop-opacity=".05"/></linearGradient>
+    <linearGradient id="destaque" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#62DDF7"/><stop offset="1" stop-color="#2E7BDA"/></linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#fundo)"/>
+  <rect x="2" y="2" width="252" height="252" rx="54" fill="none" stroke="url(#borda)" stroke-width="4"/>
+  <g id="desenho" transform="rotate(-40 128 128)">
+    <rect x="94" y="112" width="68" height="32" fill="url(#destaque)"/>
+    <rect x="68" y="66" width="32" height="124" rx="13" fill="#fff"/><rect x="156" y="66" width="32" height="124" rx="13" fill="#fff"/>
+    <rect x="40" y="92" width="22" height="72" rx="10" fill="url(#destaque)"/><rect x="194" y="92" width="22" height="72" rx="10" fill="url(#destaque)"/>
+  </g>
+</svg>
