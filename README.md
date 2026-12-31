@@ -23,6 +23,10 @@ O GitHub roda testes, lint e APK a cada envio para a `main`.
 
 1. Aumente `versionCode` e `versionName` em `app/build.gradle.kts` e gere o APK final.
 2. Passe o arquivo para o celular e abra. Ele atualiza por cima, sem perder o histórico.
+3. Para os outros: publique no GitHub, em Releases, com o APK do PC renomeado para `k-fit.apk` e a tag da versão (`v1.2`).
+
+**Link para mandar às pessoas** (sempre baixa a versão mais nova):
+https://github.com/Kelven-Colombo/K-Fit/releases/latest/download/k-fit.apk
 
 **A chave de assinatura** é `C:\Users\<você>\.android\debug.keystore`, criada pelo Android Studio (a mesma do Arpeggi).
 Só um APK assinado com ela atualiza o app instalado. Guarde uma cópia fora do PC, nunca neste repositório.
