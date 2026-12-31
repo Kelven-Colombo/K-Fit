@@ -1,0 +1,75 @@
+{
+  "treinos": [
+    {
+      "id": "A",
+      "nome": "Treino A",
+      "cardio": "Bike leve 10 min",
+      "exercicios": [
+        {
+          "id": "leg-press", "nome": "Leg press", "series": 3, "reps": [10, 12], "passo": 5,
+          "dica": "Lombar neutra, sempre encostada no banco.",
+          "banco": "Leg_Press",
+          "alternativas": [
+            { "id": "agachamento-guiado", "nome": "Agachamento na barra guiada", "banco": "Smith_Machine_Squat", "dica": "Lombar neutra, sem arredondar as costas." }
+          ]
+        },
+        { "id": "supino-aparelho", "nome": "Supino reto no aparelho", "series": 3, "reps": [8, 12], "passo": 2.5, "dica": "Punho reto, alinhado com o antebraço.", "banco": "Machine_Bench_Press" },
+        { "id": "pulley-frente", "nome": "Pulley frente", "series": 3, "reps": [8, 12], "passo": 2.5, "dica": "Puxe a barra até o peito.", "banco": "Wide-Grip_Lat_Pulldown" },
+        { "id": "cadeira-extensora", "nome": "Banco extensor", "tambem": "cadeira extensora", "series": 2, "reps": [12, 15], "passo": 2.5, "dica": "Estique o joelho e desça devagar.", "banco": "Leg_Extensions" },
+        { "id": "desenvolvimento-aparelho", "nome": "Desenvolvimento no aparelho", "series": 2, "reps": [10, 12], "passo": 2.5, "dica": "Costas apoiadas no encosto.", "banco": "Machine_Shoulder_Military_Press" },
+        { "id": "triceps-pulley", "nome": "Tríceps pulley", "series": 2, "reps": [10, 12], "passo": 2.5, "dica": "Cotovelos parados ao lado do corpo.", "banco": "Triceps_Pushdown" },
+        { "id": "prancha", "nome": "Prancha", "tipo": "tempo", "series": 3, "segundos": [20, 30], "passo": 5, "dica": "Joelhos apoiados se forçar a lombar.", "banco": "Plank" }
+      ]
+    },
+    {
+      "id": "B",
+      "nome": "Treino B",
+      "cardio": "Bike leve 10 min",
+      "exercicios": [
+        {
+          "id": "mesa-flexora", "nome": "Mesa flexora", "tambem": "banco flexor", "series": 3, "reps": [10, 12], "passo": 2.5,
+          "dica": "Quadril encostado no banco, volte devagar.",
+          "banco": "Lying_Leg_Curls",
+          "alternativas": [
+            { "id": "cadeira-flexora", "nome": "Cadeira flexora", "banco": "Seated_Leg_Curl", "dica": "Costas no encosto, volte devagar." }
+          ]
+        },
+        {
+          "id": "remada-aparelho", "nome": "Remada no aparelho", "series": 3, "reps": [8, 12], "passo": 2.5,
+          "dica": "Puxe com as costas, sem jogar o tronco para trás.",
+          "banco": "Leverage_Iso_Row",
+          "alternativas": [
+            { "id": "remada-hammer", "nome": "Remada hammer", "banco": "Leverage_Iso_Row" }
+          ]
+        },
+        { "id": "crucifixo-voador", "nome": "Crucifixo no voador", "series": 3, "reps": [10, 12], "passo": 2.5, "dica": "Costas no encosto, cotovelos levemente dobrados.", "banco": "Butterfly" },
+        {
+          "id": "elevacao-lateral", "nome": "Elevação lateral no aparelho", "series": 3, "reps": [12, 15], "passo": 2.5, "dica": "Suba até a altura dos ombros, sem encolher o pescoço.",
+          "banco": "Seated_Side_Lateral_Raise",
+          "avisoAnimacao": "O banco não tem a versão no aparelho. As fotos mostram com halteres: o movimento dos braços é o mesmo."
+        },
+        { "id": "fly-inverso", "nome": "Fly inverso", "tambem": "voador inverso", "series": 2, "reps": [12, 15], "passo": 2.5, "dica": "Peito no encosto, abra os braços para trás.", "banco": "Reverse_Machine_Flyes" },
+        { "id": "rosca-scott", "nome": "Rosca Scott", "series": 2, "reps": [10, 12], "passo": 2.5, "dica": "Punho reto, sem dobrar para trás.", "banco": "Machine_Preacher_Curls" },
+        { "id": "panturrilha-sentado", "nome": "Panturrilha sentado", "series": 3, "reps": [15, 15], "passo": 2.5, "dica": "Suba tudo, segure um instante e desça devagar.", "banco": "Seated_Calf_Raise" },
+        {
+          "id": "elevacao-pelvica", "nome": "Elevação pélvica", "series": 3, "reps": [10, 12], "passo": 5,
+          "dica": "Aperte o glúteo em cima, sem arquear a lombar.",
+          "banco": "Barbell_Hip_Thrust",
+          "alternativas": [
+            { "id": "cadeira-abdutora", "nome": "Cadeira abdutora", "reps": [12, 15], "passo": 2.5, "banco": "Thigh_Abductor", "dica": "Abra as pernas e volte devagar." }
+          ]
+        },
+        { "id": "prancha-lateral", "nome": "Prancha lateral", "tipo": "tempo", "cadaLado": true, "series": 2, "segundos": [20, 20], "passo": 5, "dica": "Corpo em linha reta, sem deixar o quadril cair.", "banco": "Side_Bridge" }
+      ]
+    }
+  ],
+  "regras": [
+    { "titulo": "Carga", "texto": "As 2 últimas reps de cada série ficam difíceis, sem perder a postura." },
+    { "titulo": "Progressão", "texto": "Fechou todas as séries no máximo da faixa? Sobe um pouco o peso e volta pro mínimo da faixa." },
+    { "titulo": "Descanso", "texto": "90 a 120 s. Soltar o ar na força, nunca prender." },
+    { "titulo": "Entre séries", "texto": "Levantar devagar dos aparelhos (pressão baixa) e beber água." },
+    { "titulo": "Enjoo", "texto": "Parar, sentar, beber água. Se não passar, encerrar o treino.", "nivel": "atencao" },
+    { "titulo": "Dor na lombar", "texto": "Se for dor, e não cansaço do músculo: trocar o exercício.", "nivel": "atencao" },
+    { "titulo": "Dor no peito, tontura forte ou falta de ar", "texto": "Parar na hora e procurar médico.", "nivel": "parar" }
+  ]
+}
